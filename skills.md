@@ -8,3 +8,7 @@ SKILLS:
 * [Riding](riding): Apprentice
 * [Swordplay](swordplay): Apprentice
 * [Survival](survival): Apprentice
+* [Charming](charming): Beginner
+* [Rituals](rituals): Beginner
+* [Candescence](candescence): Beginner
+* [Music](music): Beginner
