@@ -1,10 +1,10 @@
 SKILLS:
-* Fisticuffs: Apprentice
-* Defence: Poor
-* Perception: Apprentice
-* Scholarship: Apprentice
-* Constitution: Poor
-* Itemlore: Apprentice
-* Riding: Apprentice
-* Swordplay: Apprentice
-* Survival: Apprentice
+* [Fisticuffs](fisticuffs): Apprentice
+* [Defence](defence): Poor
+* [Perception](perception): Apprentice
+* [Scholarship](scholarship): Apprentice
+* [Constitution](constitution): Poor
+* [Itemlore](itemlore): Apprentice
+* [Riding](riding): Apprentice
+* [Swordplay](swordplay): Apprentice
+* [Survival](survival): Apprentice
