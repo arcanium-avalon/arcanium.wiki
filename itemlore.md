@@ -1,0 +1,11 @@
+Your current proficiency in Itemlore is Apprentice+80%. This is aN GENERAL skill-set.
+1. "Probe"      Probing items to discern information [Innate]
+1. "Pipes"      Smoking pipes: herbal imbibing of diverse usefulness [Innate]
+1. "Lamps"      Portable lanterns and oil lamps [Innate]
+1. "Buckets"    Buckets and other large container usage [Poor]
+1. "Weight"     You can determine the weight of an item [Poor]
+1. "Herblist"   Listing herbs you are holding [Poor]
+1. "Poisonlist" Listing poisons that you hold [Poor]
+1. "Value"      You can guess at the sale value of an item [Poor]
+1. "Musiclist"  Assessing your musical instruments [Apprentice]
+1. "Pipelist"   Listing pipes you hold and their contents [Apprentice]
