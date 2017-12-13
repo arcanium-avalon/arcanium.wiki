@@ -1,0 +1,1 @@
+Your current proficiency in Candescence is Beginner+90%. This is a GUILD skill-set.
