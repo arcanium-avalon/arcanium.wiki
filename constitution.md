@@ -1,0 +1,1 @@
+Your current proficiency in Constitution is Poor+80%. This is a GENERAL skill-set.
