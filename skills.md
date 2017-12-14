@@ -12,3 +12,5 @@ SKILLS:
 * [Rituals](rituals): Beginner
 * [Candescence](candescence): Beginner
 * [Music](music): Beginner
+* [Labours](labours): Beginner
+* [Farming](farming): Beginner
